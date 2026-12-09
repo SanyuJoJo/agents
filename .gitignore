@@ -1,0 +1,21 @@
+# ============================================================
+#  agents - Git 忽略规则
+# ============================================================
+
+# 依赖与构建产物
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# 运行时数据（文档、配置）
+data/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+*.local
+
+# 日志
+*.log
+npm-debug.log*
